@@ -1,6 +1,6 @@
 # MontyLove
 ## References
-[Todo](##Todo)
+[[Todo|##Todo]]
 ## About
 MontyLove is a marriage and dating plugin for bukkit servers.  
 It was created for MontyCraft but will work on any other bukkit servers too.  
