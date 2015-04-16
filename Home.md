@@ -1,6 +1,14 @@
 # MontyLove
 ## References
-[Todo](#Todo)
+* [About](#About)
+* [Commands](#Commands)
+* [Permissions](#Permissions)
+* [Todo](#Todo)
+* [Extra Information](#Extra)
+  * [Config](#Extra-Config)
+  * [Commands](#Extra-Commands)
+  * [Languages](#Extra-Lang)
+
 ## <a name="About"></a>About
 MontyLove is a marriage and dating plugin for bukkit servers.  
 It was created for MontyCraft but will work on any other bukkit servers too.  
@@ -43,5 +51,5 @@ The Configs will all be json format using google's library Gson.
 ### <a name="Extra-Commands"></a>Commands
 The Commands are setup using sk89q's command framework. (Link)
 
-### <a name="Extra-Languages"></a>Languages
+### <a name="Extra-Lang"></a>Languages
 ...
